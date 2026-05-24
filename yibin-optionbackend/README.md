@@ -14,6 +14,8 @@ Stage 3  data_clean_merge → Definition 滚动快照 + 日级宽表合并
 
 **远程服务器跑通**：见 [`docs/RUNBOOK_REMOTE.md`](docs/RUNBOOK_REMOTE.md)（含上传、自检、`patch_tbbo_aggregate`、Stage 2/3）。
 
+**全量 / 增量 / 扩数据**：见 [`docs/RUNBOOK_FULL_PIPELINE.md`](docs/RUNBOOK_FULL_PIPELINE.md)（推荐日常运行方案 v2）。
+
 ## 安装
 
 ```bash
