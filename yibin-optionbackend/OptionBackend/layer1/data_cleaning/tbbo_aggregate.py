@@ -126,30 +126,31 @@ class TbboMinuteAggregator:
             spread_px_close=("spread_px", "last"),
         ).reset_index()
 
+        if "side" in working.columns:
+            side_counts = (
+                working.assign(side=working["side"].astype(str))
+                .pivot_table(
+                    index=["instrument_id", "ts_minute"],
+                    columns="side",
+                    values="price",
+                    aggfunc="size",
+                    fill_value=0,
+                )
+                .rename(
+                    columns={
+                        "A": "sell_aggressor_count",
+                        "B": "buy_aggressor_count",
+                        "N": "unknown_aggressor_count",
+                    }
+                )
+                .reset_index()
+            )
+            summary = summary.merge(side_counts, on=["instrument_id", "ts_minute"], how="left")
+            del side_counts
+        else:
+            logger.warning("TBBO aggregate: missing 'side' column; aggressor counts set to 0")
+
         del grouped, working
-        release_memory()
-
-        side_counts = (
-            df.assign(side=df["side"].astype(str))
-            .pivot_table(
-                index=["instrument_id", "ts_minute"],
-                columns="side",
-                values="price",
-                aggfunc="size",
-                fill_value=0,
-            )
-            .rename(
-                columns={
-                    "A": "sell_aggressor_count",
-                    "B": "buy_aggressor_count",
-                    "N": "unknown_aggressor_count",
-                }
-            )
-            .reset_index()
-        )
-
-        summary = summary.merge(side_counts, on=["instrument_id", "ts_minute"], how="left")
-        del side_counts
         release_memory()
 
         for column in ["buy_aggressor_count", "sell_aggressor_count", "unknown_aggressor_count"]:

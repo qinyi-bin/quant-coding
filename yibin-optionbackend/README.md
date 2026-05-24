@@ -12,6 +12,8 @@ Stage 3  data_clean_merge → Definition 滚动快照 + 日级宽表合并
 
 详细设计见 [`docs/MEMORY_MANAGEMENT_PLAN.md`](docs/MEMORY_MANAGEMENT_PLAN.md)、[`docs/ENGINEERING_IMPROVEMENT_PLAN.md`](docs/ENGINEERING_IMPROVEMENT_PLAN.md)。
 
+**远程服务器跑通**：见 [`docs/RUNBOOK_REMOTE.md`](docs/RUNBOOK_REMOTE.md)（含上传、自检、`patch_tbbo_aggregate`、Stage 2/3）。
+
 ## 安装
 
 ```bash
