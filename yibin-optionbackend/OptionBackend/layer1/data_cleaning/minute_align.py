@@ -177,9 +177,15 @@ class MinuteDataAligner:
 
         read_cols = self._read_columns_for_schema(schema_name)
         frame = read_parquet_subset(path, columns=read_cols).copy()
-        rename_map = {"ts_event": "datetime", "ts_minute": "datetime"}
-        available_rename_map = {key: value for key, value in rename_map.items() if key in frame.columns}
-        frame = frame.rename(columns=available_rename_map)
+        if "datetime" not in frame.columns:
+            if "ts_event" in frame.columns:
+                frame = frame.rename(columns={"ts_event": "datetime"})
+            elif "ts_minute" in frame.columns:
+                frame = frame.rename(columns={"ts_minute": "datetime"})
+        else:
+            drop_cols = [c for c in ("ts_event", "ts_minute") if c in frame.columns]
+            if drop_cols:
+                frame = frame.drop(columns=drop_cols)
         if "datetime" not in frame.columns or "instrument_id" not in frame.columns:
             return pd.DataFrame(columns=["instrument_id", "datetime"])
 
