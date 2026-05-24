@@ -33,8 +33,10 @@ check "pyproject.toml exists" "test -f pyproject.toml"
 check "OptionBackend importable" "test -d OptionBackend"
 check "quality_checks.py" "test -f OptionBackend/pipeline/quality_checks.py"
 check "logging_config.py" "test -f OptionBackend/pipeline/logging_config.py"
-check "tbbo_aggregate patched (working.assign)" \
-  "grep -q 'working.assign(side=working' OptionBackend/layer1/data_cleaning/tbbo_aggregate.py"
+check "tbbo_aggregate patched (_side_aggressor_counts)" \
+  "grep -q '_side_aggressor_counts' OptionBackend/layer1/data_cleaning/tbbo_aggregate.py"
+check "tbbo_aggregate no df.assign side bug" \
+  "! grep -q 'df.assign(side=df' OptionBackend/layer1/data_cleaning/tbbo_aggregate.py"
 warn_if "minute_align readable" "test -f OptionBackend/layer1/data_cleaning/minute_align.py"
 
 if test -d .venv/bin; then
