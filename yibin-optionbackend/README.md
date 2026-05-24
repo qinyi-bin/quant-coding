@@ -12,11 +12,23 @@ Stage 3  data_clean_merge → Definition 滚动快照 + 日级宽表合并
 
 详细设计见 [`docs/MEMORY_MANAGEMENT_PLAN.md`](docs/MEMORY_MANAGEMENT_PLAN.md)、[`docs/ENGINEERING_IMPROVEMENT_PLAN.md`](docs/ENGINEERING_IMPROVEMENT_PLAN.md)。
 
+**远程服务器跑通**：见 [`docs/RUNBOOK_REMOTE.md`](docs/RUNBOOK_REMOTE.md)（含上传、自检、`patch_tbbo_aggregate`、Stage 2/3）。
+
 ## 安装
 
 ```bash
 cd yibin-optionbackend
 pip install -e .
+```
+
+### 本地/CI 快速验收（无 Databento 原始文件时）
+
+```bash
+source scripts/setup_env.sh          # 设置 OPTION_* 路径（可改 OPTION_DATA_BASE）
+python scripts/bootstrap_fixtures.py # 写入 decoded 样例（2026-05-01）
+python -m OptionBackend.run_pipeline --stage 2 --instrument gc --memory-log
+python -m OptionBackend.run_pipeline --stage 3 --instrument gc --target-dates 2026-05-01 --memory-log
+python scripts/stage1_status.py      # 查看 Stage 1 下载就绪情况
 ```
 
 依赖：`pandas`、`pyarrow`、`tqdm`、`databento`、`psutil`（内存监控）。

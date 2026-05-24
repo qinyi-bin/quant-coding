@@ -70,89 +70,121 @@ class TbboMinuteAggregator:
         output_dir.mkdir(parents=True, exist_ok=True)
         return output_dir / f"{file_date}.parquet"
 
+    @staticmethod
+    def _normalize_side_label(value: object) -> str:
+        text = str(value).strip().upper()
+        if not text:
+            return "N"
+        return text[-1] if text[-1] in {"A", "B", "N"} else text[:1]
+
+    @classmethod
+    def _side_aggressor_counts(cls, working: pd.DataFrame) -> pd.DataFrame:
+        """Per-minute aggressor counts; must use `working` (has ts_minute), not raw df."""
+        base = working[["instrument_id", "ts_minute"]].drop_duplicates()
+        if "side" not in working.columns or "price" not in working.columns:
+            for column in ("sell_aggressor_count", "buy_aggressor_count", "unknown_aggressor_count"):
+                base[column] = 0
+            return base
+
+        side_frame = working.loc[:, ["instrument_id", "ts_minute", "side", "price"]].copy()
+        side_frame["side_key"] = side_frame["side"].map(cls._normalize_side_label)
+        counts = (
+            side_frame.groupby(["instrument_id", "ts_minute", "side_key"], dropna=False)["price"]
+            .size()
+            .unstack(fill_value=0)
+            .reset_index()
+        )
+        rename = {
+            "A": "sell_aggressor_count",
+            "B": "buy_aggressor_count",
+            "N": "unknown_aggressor_count",
+        }
+        counts = counts.rename(columns={key: rename[key] for key in rename if key in counts.columns})
+        for column in rename.values():
+            if column not in counts.columns:
+                counts[column] = 0
+        return counts.loc[
+            :, ["instrument_id", "ts_minute", *rename.values()]
+        ]
+
     def aggregate_to_minute(self, df: pd.DataFrame) -> pd.DataFrame:
-        working = df
+        if df.empty:
+            return df.copy()
+
+        working = df.copy()
         working["ts_event"] = pd.to_datetime(working["ts_event"], utc=True)
-        working["ts_recv"] = pd.to_datetime(working["ts_recv"], utc=True)
-        working = working.sort_values(
-            ["instrument_id", "ts_event", "sequence", "ts_recv"], kind="stable"
-        ).reset_index(drop=True)
+        if "ts_recv" in working.columns:
+            working["ts_recv"] = pd.to_datetime(working["ts_recv"], utc=True)
+        sort_columns = [
+            column
+            for column in ("instrument_id", "ts_event", "sequence", "ts_recv")
+            if column in working.columns
+        ]
+        working = working.sort_values(sort_columns, kind="stable").reset_index(drop=True)
 
         working["ts_minute"] = working["ts_event"].dt.floor("min")
         working["mid_px"] = (working["bid_px_00"] + working["ask_px_00"]) / 2.0
         working["spread_px"] = working["ask_px_00"] - working["bid_px_00"]
         working["trade_notional"] = working["price"] * working["size"]
 
+        agg_spec: dict[str, tuple[str, str]] = {
+            "symbol": ("symbol", "last"),
+            "leaf_name": ("leaf_name", "last"),
+            "source_schema": ("source_schema", "last"),
+            "file_date": ("file_date", "last"),
+            "publisher_id": ("publisher_id", "last"),
+            "ts_event_first": ("ts_event", "first"),
+            "ts_event_last": ("ts_event", "last"),
+            "trade_count": ("price", "size"),
+            "trade_price_open": ("price", "first"),
+            "trade_price_high": ("price", "max"),
+            "trade_price_low": ("price", "min"),
+            "trade_price_close": ("price", "last"),
+            "trade_size_sum": ("size", "sum"),
+            "trade_size_max": ("size", "max"),
+            "trade_notional_sum": ("trade_notional", "sum"),
+            "bid_px_open": ("bid_px_00", "first"),
+            "bid_px_high": ("bid_px_00", "max"),
+            "bid_px_low": ("bid_px_00", "min"),
+            "bid_px_close": ("bid_px_00", "last"),
+            "ask_px_open": ("ask_px_00", "first"),
+            "ask_px_high": ("ask_px_00", "max"),
+            "ask_px_low": ("ask_px_00", "min"),
+            "ask_px_close": ("ask_px_00", "last"),
+            "bid_sz_last": ("bid_sz_00", "last"),
+            "ask_sz_last": ("ask_sz_00", "last"),
+            "bid_ct_last": ("bid_ct_00", "last"),
+            "ask_ct_last": ("ask_ct_00", "last"),
+            "mid_px_open": ("mid_px", "first"),
+            "mid_px_high": ("mid_px", "max"),
+            "mid_px_low": ("mid_px", "min"),
+            "mid_px_close": ("mid_px", "last"),
+            "spread_px_open": ("spread_px", "first"),
+            "spread_px_high": ("spread_px", "max"),
+            "spread_px_low": ("spread_px", "min"),
+            "spread_px_close": ("spread_px", "last"),
+        }
+        if "ts_recv" in working.columns:
+            agg_spec["ts_recv_first"] = ("ts_recv", "first")
+            agg_spec["ts_recv_last"] = ("ts_recv", "last")
+        if "sequence" in working.columns:
+            agg_spec["sequence_first"] = ("sequence", "first")
+            agg_spec["sequence_last"] = ("sequence", "last")
+
         grouped = working.groupby(["instrument_id", "ts_minute"], sort=True, dropna=False)
-        summary = grouped.agg(
-            symbol=("symbol", "last"),
-            leaf_name=("leaf_name", "last"),
-            source_schema=("source_schema", "last"),
-            file_date=("file_date", "last"),
-            publisher_id=("publisher_id", "last"),
-            ts_event_first=("ts_event", "first"),
-            ts_event_last=("ts_event", "last"),
-            ts_recv_first=("ts_recv", "first"),
-            ts_recv_last=("ts_recv", "last"),
-            sequence_first=("sequence", "first"),
-            sequence_last=("sequence", "last"),
-            trade_count=("price", "size"),
-            trade_price_open=("price", "first"),
-            trade_price_high=("price", "max"),
-            trade_price_low=("price", "min"),
-            trade_price_close=("price", "last"),
-            trade_size_sum=("size", "sum"),
-            trade_size_max=("size", "max"),
-            trade_notional_sum=("trade_notional", "sum"),
-            bid_px_open=("bid_px_00", "first"),
-            bid_px_high=("bid_px_00", "max"),
-            bid_px_low=("bid_px_00", "min"),
-            bid_px_close=("bid_px_00", "last"),
-            ask_px_open=("ask_px_00", "first"),
-            ask_px_high=("ask_px_00", "max"),
-            ask_px_low=("ask_px_00", "min"),
-            ask_px_close=("ask_px_00", "last"),
-            bid_sz_last=("bid_sz_00", "last"),
-            ask_sz_last=("ask_sz_00", "last"),
-            bid_ct_last=("bid_ct_00", "last"),
-            ask_ct_last=("ask_ct_00", "last"),
-            mid_px_open=("mid_px", "first"),
-            mid_px_high=("mid_px", "max"),
-            mid_px_low=("mid_px", "min"),
-            mid_px_close=("mid_px", "last"),
-            spread_px_open=("spread_px", "first"),
-            spread_px_high=("spread_px", "max"),
-            spread_px_low=("spread_px", "min"),
-            spread_px_close=("spread_px", "last"),
-        ).reset_index()
+        agg_spec = {
+            key: spec
+            for key, spec in agg_spec.items()
+            if spec[0] in working.columns or spec[0] in working
+        }
+        summary = grouped.agg(**agg_spec).reset_index()
 
-        del grouped, working
-        release_memory()
-
-        side_counts = (
-            df.assign(side=df["side"].astype(str))
-            .pivot_table(
-                index=["instrument_id", "ts_minute"],
-                columns="side",
-                values="price",
-                aggfunc="size",
-                fill_value=0,
-            )
-            .rename(
-                columns={
-                    "A": "sell_aggressor_count",
-                    "B": "buy_aggressor_count",
-                    "N": "unknown_aggressor_count",
-                }
-            )
-            .reset_index()
-        )
-
+        side_counts = self._side_aggressor_counts(working)
         summary = summary.merge(side_counts, on=["instrument_id", "ts_minute"], how="left")
-        del side_counts
+        del side_counts, grouped, working
         release_memory()
 
-        for column in ["buy_aggressor_count", "sell_aggressor_count", "unknown_aggressor_count"]:
+        for column in ("buy_aggressor_count", "sell_aggressor_count", "unknown_aggressor_count"):
             if column not in summary.columns:
                 summary[column] = 0
             summary[column] = summary[column].fillna(0).astype(int)
