@@ -120,12 +120,6 @@ def main() -> None:
     if args.target_dates:
         target_dates_set = set(args.target_dates)
 
-    if args.memory_debug:
-        enable_tracemalloc_debug()
-
-    memory_monitor = _build_memory_monitor(args, paths)
-    run_id = time.strftime("%Y%m%d_%H%M%S")
-
     if args.dry_run:
         logger.info("[DRY-RUN] instrument=%s stages=%s", args.instrument, args.stage)
         if args.stage in {"1", "all"}:
@@ -145,6 +139,12 @@ def main() -> None:
                 target_dates_set,
             )
         return
+
+    if args.memory_debug:
+        enable_tracemalloc_debug()
+
+    memory_monitor = _build_memory_monitor(args, paths)
+    run_id = time.strftime("%Y%m%d_%H%M%S")
 
     budget_stage2 = args.memory_budget_stage2
     if budget_stage2 is None:
