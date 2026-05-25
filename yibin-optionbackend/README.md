@@ -18,6 +18,8 @@ Stage 3  data_clean_merge → Definition 滚动快照 + 日级宽表合并
 
 **仅用远程已有 DBN（从桌面上传代码开始）**：见 [`docs/RUNBOOK_EXISTING_DATA_ONLY.md`](docs/RUNBOOK_EXISTING_DATA_ONLY.md)。
 
+**改进方案 v3（tmux + 日志 + 分阶段）**：见 [`docs/RUNBOOK_IMPROVED.md`](docs/RUNBOOK_IMPROVED.md)，脚本 `scripts/run_tmux_pipeline.sh`。
+
 ## 安装
 
 ```bash
