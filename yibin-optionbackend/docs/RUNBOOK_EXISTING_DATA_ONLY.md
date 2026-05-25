@@ -10,7 +10,7 @@
 |----|------|
 | 服务器 | `yibinqin@150.109.79.42`（`qs-compute-research-hk-01`） |
 | 已有原始数据 | `/srv/quant/research/options/data/tmp/databento` 下已有 `*.dbn.zst` |
-| 本机代码 | `C:\Users\Administrator\Desktop\quant-server-option-main\yibin-optionbackend`（或 `%USERPROFILE%\Desktop\...`） |
+| 本机代码 | `C:\Users\Administrator\Desktop\yibin-optionbackend`（桌面独立文件夹） |
 | 不做 | 新下载 DBN、拷贝更多历史、扩大 `START/END` |
 
 ---
@@ -47,7 +47,7 @@ scp -i "C:\Users\Administrator\.ssh\options_server_key" -r "C:\Users\Administrat
 ### 方式 B — 只覆盖代码目录（已有旧上传时）
 
 ```powershell
-$SRC = "C:\Users\Administrator\Desktop\quant-server-option-main\yibin-optionbackend"
+$SRC = "C:\Users\Administrator\Desktop\yibin-optionbackend"
 $DST = "yibinqin@150.109.79.42:/srv/quant/research/options/yibin-optionbackend"
 $key = "C:\Users\Administrator\.ssh\options_server_key"
 scp -i $key -r "$SRC\OptionBackend" "$SRC\scripts" "$SRC\pyproject.toml" "$SRC\requirements.txt" "$SRC\README.md" "$SRC\docs" "$SRC\run_pipeline.sh" "${DST}/"
