@@ -16,6 +16,8 @@ Stage 3  data_clean_merge → Definition 滚动快照 + 日级宽表合并
 
 **全量 / 增量 / 扩数据**：见 [`docs/RUNBOOK_FULL_PIPELINE.md`](docs/RUNBOOK_FULL_PIPELINE.md)（推荐日常运行方案 v2）。
 
+**仅用远程已有 DBN（从桌面上传代码开始）**：见 [`docs/RUNBOOK_EXISTING_DATA_ONLY.md`](docs/RUNBOOK_EXISTING_DATA_ONLY.md)。
+
 ## 安装
 
 ```bash
