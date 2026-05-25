@@ -26,8 +26,8 @@
 
 | 角色 | 路径 |
 |------|------|
-| 本机代码 | `C:\Users\27744\Desktop\quant-server-option-main\yibin-optionbackend` |
-| SSH 密钥 | `C:\Users\27744\.ssh\options_server_key` |
+| 本机代码 | `C:\Users\Administrator\Desktop\quant-server-option-main\yibin-optionbackend` |
+| SSH 密钥 | `C:\Users\Administrator\.ssh\options_server_key` |
 | 服务器项目 | `/srv/quant/research/options/yibin-optionbackend` |
 | 原始 DBN | `/srv/quant/research/options/data/tmp/databento` |
 | 共享产出 | `/srv/quant/shared_data/options/{raw_data,decoded_data,cleaned_data,merged}` |
@@ -38,17 +38,17 @@
 
 ```powershell
 # 整包上传
-scp -i "C:\Users\27744\.ssh\options_server_key" -r `
-  "C:\Users\27744\Desktop\quant-server-option-main\yibin-optionbackend" `
+scp -i "C:\Users\Administrator\.ssh\options_server_key" -r `
+  "C:\Users\Administrator\Desktop\quant-server-option-main\yibin-optionbackend" `
   yibinqin@150.109.79.42:/srv/quant/research/options/
 ```
 
 仅更新关键文件（已上传过整包时）：
 
 ```powershell
-$SRC = "C:\Users\27744\Desktop\quant-server-option-main\yibin-optionbackend"
+$SRC = "C:\Users\Administrator\Desktop\quant-server-option-main\yibin-optionbackend"
 $DST = "yibinqin@150.109.79.42:/srv/quant/research/options/yibin-optionbackend"
-scp -i "C:\Users\27744\.ssh\options_server_key" `
+scp -i "C:\Users\Administrator\.ssh\options_server_key" `
   "$SRC\OptionBackend\pipeline\quality_checks.py" `
   "$SRC\OptionBackend\pipeline\logging_config.py" `
   "$SRC\OptionBackend\layer1\data_cleaning\tbbo_aggregate.py" `

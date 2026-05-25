@@ -37,15 +37,15 @@ flowchart TB
 ### 1.1 本机上传（PowerShell，未 SSH）
 
 ```powershell
-scp -i "C:\Users\27744\.ssh\options_server_key" -r "C:\Users\27744\Desktop\quant-server-option-main\yibin-optionbackend" yibinqin@150.109.79.42:/srv/quant/research/options/
+scp -i "C:\Users\Administrator\.ssh\options_server_key" -r "C:\Users\Administrator\Desktop\quant-server-option-main\yibin-optionbackend" yibinqin@150.109.79.42:/srv/quant/research/options/
 ```
 
 或仅更新关键文件：
 
 ```powershell
-$R="C:\Users\27744\Desktop\quant-server-option-main\yibin-optionbackend"
+$R="C:\Users\Administrator\Desktop\quant-server-option-main\yibin-optionbackend"
 $H="yibinqin@150.109.79.42:/srv/quant/research/options/yibin-optionbackend"
-scp -i "C:\Users\27744\.ssh\options_server_key" "$R\OptionBackend\layer1\data_cleaning\tbbo_aggregate.py" "$H/OptionBackend/layer1/data_cleaning/tbbo_aggregate.py"
+scp -i "C:\Users\Administrator\.ssh\options_server_key" "$R\OptionBackend\layer1\data_cleaning\tbbo_aggregate.py" "$H/OptionBackend/layer1/data_cleaning/tbbo_aggregate.py"
 ```
 
 ### 1.2 服务器环境
