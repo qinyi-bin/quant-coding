@@ -10,7 +10,7 @@ Stage 2  data_cleaning    → 同步 / 解码 / 标的筛选 / TBBO 聚合 / 分
 Stage 3  data_clean_merge → Definition 滚动快照 + 日级宽表合并
 ```
 
-详细设计见 [`docs/MEMORY_MANAGEMENT_PLAN.md`](docs/MEMORY_MANAGEMENT_PLAN.md)、[`docs/ENGINEERING_IMPROVEMENT_PLAN.md`](docs/ENGINEERING_IMPROVEMENT_PLAN.md)。
+详细设计见 [`docs/MEMORY_MANAGEMENT_PLAN.md`](docs/MEMORY_MANAGEMENT_PLAN.md)、[`docs/ENGINEERING_IMPROVEMENT_PLAN.md`](docs/ENGINEERING_IMPROVEMENT_PLAN.md)、[`docs/DATA_LAKE_MANAGEMENT.md`](docs/DATA_LAKE_MANAGEMENT.md)（数据湖目录、优化与运维）。
 
 **远程服务器跑通**：见 [`docs/RUNBOOK_REMOTE.md`](docs/RUNBOOK_REMOTE.md)（含上传、自检、`patch_tbbo_aggregate`、Stage 2/3）。
 
