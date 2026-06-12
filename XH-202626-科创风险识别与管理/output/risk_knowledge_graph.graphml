@@ -1,0 +1,1503 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d5" for="edge" attr.name="rel" attr.type="string" />
+  <key id="d4" for="node" attr.name="year" attr.type="string" />
+  <key id="d3" for="node" attr.name="loss" attr.type="string" />
+  <key id="d2" for="node" attr.name="color" attr.type="string" />
+  <key id="d1" for="node" attr.name="ntype" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="DIM:ALG">
+      <data key="d0">算法与技术安全</data>
+      <data key="d1">维度</data>
+      <data key="d2">#E64B35</data>
+    </node>
+    <node id="SUB:ALG-1">
+      <data key="d0">算法失效与安全事故</data>
+      <data key="d1">子类</data>
+      <data key="d2">#E64B35</data>
+    </node>
+    <node id="SUB:ALG-2">
+      <data key="d0">模型幻觉与输出可靠性</data>
+      <data key="d1">子类</data>
+      <data key="d2">#E64B35</data>
+    </node>
+    <node id="SUB:ALG-3">
+      <data key="d0">对抗攻击与算法滥用</data>
+      <data key="d1">子类</data>
+      <data key="d2">#E64B35</data>
+    </node>
+    <node id="SUB:ALG-4">
+      <data key="d0">技术路线与迭代风险</data>
+      <data key="d1">子类</data>
+      <data key="d2">#E64B35</data>
+    </node>
+    <node id="DIM:DATA">
+      <data key="d0">数据合规与安全</data>
+      <data key="d1">维度</data>
+      <data key="d2">#4DBBD5</data>
+    </node>
+    <node id="SUB:DATA-1">
+      <data key="d0">个人信息保护违规</data>
+      <data key="d1">子类</data>
+      <data key="d2">#4DBBD5</data>
+    </node>
+    <node id="SUB:DATA-2">
+      <data key="d0">数据跨境流动违规</data>
+      <data key="d1">子类</data>
+      <data key="d2">#4DBBD5</data>
+    </node>
+    <node id="SUB:DATA-3">
+      <data key="d0">数据泄露与内部滥用</data>
+      <data key="d1">子类</data>
+      <data key="d2">#4DBBD5</data>
+    </node>
+    <node id="SUB:DATA-4">
+      <data key="d0">训练数据来源合法性</data>
+      <data key="d1">子类</data>
+      <data key="d2">#4DBBD5</data>
+    </node>
+    <node id="DIM:ETH">
+      <data key="d0">科技伦理</data>
+      <data key="d1">维度</data>
+      <data key="d2">#00A087</data>
+    </node>
+    <node id="SUB:ETH-1">
+      <data key="d0">伦理审查与治理缺失</data>
+      <data key="d1">子类</data>
+      <data key="d2">#00A087</data>
+    </node>
+    <node id="SUB:ETH-2">
+      <data key="d0">深度伪造与技术滥用</data>
+      <data key="d1">子类</data>
+      <data key="d2">#00A087</data>
+    </node>
+    <node id="SUB:ETH-3">
+      <data key="d0">算法歧视与公平性</data>
+      <data key="d1">子类</data>
+      <data key="d2">#00A087</data>
+    </node>
+    <node id="SUB:ETH-4">
+      <data key="d0">社会影响与舆情风险</data>
+      <data key="d1">子类</data>
+      <data key="d2">#00A087</data>
+    </node>
+    <node id="DIM:IP">
+      <data key="d0">知识产权</data>
+      <data key="d1">维度</data>
+      <data key="d2">#3C5488</data>
+    </node>
+    <node id="SUB:IP-1">
+      <data key="d0">专利侵权与诉讼</data>
+      <data key="d1">子类</data>
+      <data key="d2">#3C5488</data>
+    </node>
+    <node id="SUB:IP-2">
+      <data key="d0">商业秘密泄露</data>
+      <data key="d1">子类</data>
+      <data key="d2">#3C5488</data>
+    </node>
+    <node id="SUB:IP-3">
+      <data key="d0">训练语料与内容版权</data>
+      <data key="d1">子类</data>
+      <data key="d2">#3C5488</data>
+    </node>
+    <node id="SUB:IP-4">
+      <data key="d0">海外知识产权壁垒</data>
+      <data key="d1">子类</data>
+      <data key="d2">#3C5488</data>
+    </node>
+    <node id="DIM:GEO">
+      <data key="d0">地缘政治与供应链</data>
+      <data key="d1">维度</data>
+      <data key="d2">#F39B7F</data>
+    </node>
+    <node id="SUB:GEO-1">
+      <data key="d0">出口管制与实体清单</data>
+      <data key="d1">子类</data>
+      <data key="d2">#F39B7F</data>
+    </node>
+    <node id="SUB:GEO-2">
+      <data key="d0">关键供应链断供</data>
+      <data key="d1">子类</data>
+      <data key="d2">#F39B7F</data>
+    </node>
+    <node id="SUB:GEO-3">
+      <data key="d0">海外市场准入与审查</data>
+      <data key="d1">子类</data>
+      <data key="d2">#F39B7F</data>
+    </node>
+    <node id="SUB:GEO-4">
+      <data key="d0">跨境投融资限制</data>
+      <data key="d1">子类</data>
+      <data key="d2">#F39B7F</data>
+    </node>
+    <node id="DIM:FIN">
+      <data key="d0">融资与商业化</data>
+      <data key="d1">维度</data>
+      <data key="d2">#8491B4</data>
+    </node>
+    <node id="SUB:FIN-1">
+      <data key="d0">估值泡沫与融资断裂</data>
+      <data key="d1">子类</data>
+      <data key="d2">#8491B4</data>
+    </node>
+    <node id="SUB:FIN-2">
+      <data key="d0">商业化落地失败</data>
+      <data key="d1">子类</data>
+      <data key="d2">#8491B4</data>
+    </node>
+    <node id="SUB:FIN-3">
+      <data key="d0">现金流与研发投入失衡</data>
+      <data key="d1">子类</data>
+      <data key="d2">#8491B4</data>
+    </node>
+    <node id="SUB:FIN-4">
+      <data key="d0">财务造假与信息披露</data>
+      <data key="d1">子类</data>
+      <data key="d2">#8491B4</data>
+    </node>
+    <node id="LC:初创期">
+      <data key="d0">初创期</data>
+      <data key="d1">生命周期</data>
+      <data key="d2">#999999</data>
+    </node>
+    <node id="LC:成长期">
+      <data key="d0">成长期</data>
+      <data key="d1">生命周期</data>
+      <data key="d2">#999999</data>
+    </node>
+    <node id="LC:成熟期">
+      <data key="d0">成熟期</data>
+      <data key="d1">生命周期</data>
+      <data key="d2">#999999</data>
+    </node>
+    <node id="LC:出海拓展期">
+      <data key="d0">出海拓展期</data>
+      <data key="d1">生命周期</data>
+      <data key="d2">#999999</data>
+    </node>
+    <node id="CASE:C001">
+      <data key="d0">Uber自动驾驶路测致死事故</data>
+      <data key="d1">案例</data>
+      <data key="d2">#E64B35</data>
+      <data key="d3">4</data>
+      <data key="d4">2018</data>
+    </node>
+    <node id="COMP:Uber ATG">
+      <data key="d0">Uber ATG</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C002">
+      <data key="d0">Cruise无人车碾压拖拽行人事件</data>
+      <data key="d1">案例</data>
+      <data key="d2">#E64B35</data>
+      <data key="d3">5</data>
+      <data key="d4">2023</data>
+    </node>
+    <node id="COMP:Cruise">
+      <data key="d0">Cruise</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C003">
+      <data key="d0">特斯拉Autopilot大规模召回</data>
+      <data key="d1">案例</data>
+      <data key="d2">#E64B35</data>
+      <data key="d3">3</data>
+      <data key="d4">2023</data>
+    </node>
+    <node id="COMP:特斯拉">
+      <data key="d0">特斯拉</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C004">
+      <data key="d0">律师援引ChatGPT虚构判例被处罚</data>
+      <data key="d1">案例</data>
+      <data key="d2">#E64B35</data>
+      <data key="d3">1</data>
+      <data key="d4">2023</data>
+    </node>
+    <node id="COMP:Levidow律所">
+      <data key="d0">Levidow律所</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C005">
+      <data key="d0">加航客服机器人误导赔偿案</data>
+      <data key="d1">案例</data>
+      <data key="d2">#E64B35</data>
+      <data key="d3">1</data>
+      <data key="d4">2024</data>
+    </node>
+    <node id="COMP:加拿大航空">
+      <data key="d0">加拿大航空</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C006">
+      <data key="d0">谷歌Gemini人物图像生成争议</data>
+      <data key="d1">案例</data>
+      <data key="d2">#E64B35</data>
+      <data key="d3">2</data>
+      <data key="d4">2024</data>
+    </node>
+    <node id="COMP:谷歌">
+      <data key="d0">谷歌</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C007">
+      <data key="d0">微软Tay聊天机器人被诱导失控</data>
+      <data key="d1">案例</data>
+      <data key="d2">#E64B35</data>
+      <data key="d3">2</data>
+      <data key="d4">2016</data>
+    </node>
+    <node id="COMP:微软">
+      <data key="d0">微软</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C008">
+      <data key="d0">DeepSeek遭大规模网络攻击</data>
+      <data key="d1">案例</data>
+      <data key="d2">#E64B35</data>
+      <data key="d3">2</data>
+      <data key="d4">2025</data>
+    </node>
+    <node id="COMP:深度求索">
+      <data key="d0">深度求索</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C009">
+      <data key="d0">Argo AI关停清算</data>
+      <data key="d1">案例</data>
+      <data key="d2">#E64B35</data>
+      <data key="d3">5</data>
+      <data key="d4">2022</data>
+    </node>
+    <node id="COMP:Argo AI">
+      <data key="d0">Argo AI</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C010">
+      <data key="d0">IBM Watson Health折戟出售</data>
+      <data key="d1">案例</data>
+      <data key="d2">#E64B35</data>
+      <data key="d3">4</data>
+      <data key="d4">2022</data>
+    </node>
+    <node id="COMP:IBM">
+      <data key="d0">IBM</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C011">
+      <data key="d0">滴滴网络安全审查与80.26亿元处罚</data>
+      <data key="d1">案例</data>
+      <data key="d2">#4DBBD5</data>
+      <data key="d3">5</data>
+      <data key="d4">2022</data>
+    </node>
+    <node id="COMP:滴滴全球">
+      <data key="d0">滴滴全球</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C012">
+      <data key="d0">Worldcoin虹膜数据采集被多国叫停</data>
+      <data key="d1">案例</data>
+      <data key="d2">#4DBBD5</data>
+      <data key="d3">3</data>
+      <data key="d4">2023</data>
+    </node>
+    <node id="COMP:Tools for Humanity">
+      <data key="d0">Tools for Humanity</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C013">
+      <data key="d0">Clearview AI人脸爬取多国处罚</data>
+      <data key="d1">案例</data>
+      <data key="d2">#4DBBD5</data>
+      <data key="d3">3</data>
+      <data key="d4">2022</data>
+    </node>
+    <node id="COMP:Clearview AI">
+      <data key="d0">Clearview AI</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C014">
+      <data key="d0">Facebook剑桥分析数据滥用案</data>
+      <data key="d1">案例</data>
+      <data key="d2">#4DBBD5</data>
+      <data key="d3">5</data>
+      <data key="d4">2018</data>
+    </node>
+    <node id="COMP:Facebook">
+      <data key="d0">Facebook</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C015">
+      <data key="d0">Meta数据跨境传输12亿欧元罚款</data>
+      <data key="d1">案例</data>
+      <data key="d2">#4DBBD5</data>
+      <data key="d3">4</data>
+      <data key="d4">2023</data>
+    </node>
+    <node id="COMP:Meta">
+      <data key="d0">Meta</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C016">
+      <data key="d0">意大利封禁ChatGPT事件</data>
+      <data key="d1">案例</data>
+      <data key="d2">#4DBBD5</data>
+      <data key="d3">2</data>
+      <data key="d4">2023</data>
+    </node>
+    <node id="COMP:OpenAI">
+      <data key="d0">OpenAI</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C017">
+      <data key="d0">华大基因人类遗传资源违规出境处罚</data>
+      <data key="d1">案例</data>
+      <data key="d2">#4DBBD5</data>
+      <data key="d3">2</data>
+      <data key="d4">2018</data>
+    </node>
+    <node id="COMP:华大基因等">
+      <data key="d0">华大基因等</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C018">
+      <data key="d0">三星员工使用ChatGPT泄露芯片机密</data>
+      <data key="d1">案例</data>
+      <data key="d2">#4DBBD5</data>
+      <data key="d3">2</data>
+      <data key="d4">2023</data>
+    </node>
+    <node id="COMP:三星电子">
+      <data key="d0">三星电子</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C019">
+      <data key="d0">蔚来用户数据被窃取勒索</data>
+      <data key="d1">案例</data>
+      <data key="d2">#4DBBD5</data>
+      <data key="d3">3</data>
+      <data key="d4">2022</data>
+    </node>
+    <node id="COMP:蔚来汽车">
+      <data key="d0">蔚来汽车</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C020">
+      <data key="d0">23andMe基因数据泄露及后续破产</data>
+      <data key="d1">案例</data>
+      <data key="d2">#4DBBD5</data>
+      <data key="d3">5</data>
+      <data key="d4">2023</data>
+    </node>
+    <node id="COMP:23andMe">
+      <data key="d0">23andMe</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C021">
+      <data key="d0">纽约时报诉OpenAI/微软版权案</data>
+      <data key="d1">案例</data>
+      <data key="d2">#3C5488</data>
+      <data key="d3">4</data>
+      <data key="d4">2023</data>
+    </node>
+    <node id="CASE:C022">
+      <data key="d0">Getty Images诉Stability AI案</data>
+      <data key="d1">案例</data>
+      <data key="d2">#3C5488</data>
+      <data key="d3">3</data>
+      <data key="d4">2023</data>
+    </node>
+    <node id="COMP:Stability AI">
+      <data key="d0">Stability AI</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C023">
+      <data key="d0">环球等三大唱片公司诉Suno/Udio</data>
+      <data key="d1">案例</data>
+      <data key="d2">#3C5488</data>
+      <data key="d3">3</data>
+      <data key="d4">2024</data>
+    </node>
+    <node id="COMP:Suno">
+      <data key="d0">Suno</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C024">
+      <data key="d0">GitHub Copilot开源协议集体诉讼</data>
+      <data key="d1">案例</data>
+      <data key="d2">#3C5488</data>
+      <data key="d3">2</data>
+      <data key="d4">2022</data>
+    </node>
+    <node id="COMP:GitHub">
+      <data key="d0">GitHub</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C025">
+      <data key="d0">海能达商业秘密案被判巨额赔偿</data>
+      <data key="d1">案例</data>
+      <data key="d2">#3C5488</data>
+      <data key="d3">4</data>
+      <data key="d4">2020</data>
+    </node>
+    <node id="COMP:海能达">
+      <data key="d0">海能达</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C026">
+      <data key="d0">特斯拉诉小鹏汽车工程师窃密案</data>
+      <data key="d1">案例</data>
+      <data key="d2">#3C5488</data>
+      <data key="d3">2</data>
+      <data key="d4">2019</data>
+    </node>
+    <node id="COMP:小鹏汽车">
+      <data key="d0">小鹏汽车</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C027">
+      <data key="d0">中微半导体与Veeco专利互诉</data>
+      <data key="d1">案例</data>
+      <data key="d2">#3C5488</data>
+      <data key="d3">2</data>
+      <data key="d4">2017</data>
+    </node>
+    <node id="COMP:中微半导体">
+      <data key="d0">中微半导体</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C028">
+      <data key="d0">宁德时代诉中创新航专利系列案</data>
+      <data key="d1">案例</data>
+      <data key="d2">#3C5488</data>
+      <data key="d3">3</data>
+      <data key="d4">2021</data>
+    </node>
+    <node id="COMP:中创新航">
+      <data key="d0">中创新航</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C029">
+      <data key="d0">大疆与道通智能美国337及专利互诉</data>
+      <data key="d1">案例</data>
+      <data key="d2">#3C5488</data>
+      <data key="d3">2</data>
+      <data key="d4">2018</data>
+    </node>
+    <node id="COMP:大疆">
+      <data key="d0">大疆</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C030">
+      <data key="d0">福建晋华美光案与实体清单复合危机</data>
+      <data key="d1">案例</data>
+      <data key="d2">#F39B7F</data>
+      <data key="d3">5</data>
+      <data key="d4">2018</data>
+    </node>
+    <node id="COMP:福建晋华">
+      <data key="d0">福建晋华</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C031">
+      <data key="d0">中兴通讯出口管制拒绝令危机</data>
+      <data key="d1">案例</data>
+      <data key="d2">#F39B7F</data>
+      <data key="d3">5</data>
+      <data key="d4">2018</data>
+    </node>
+    <node id="COMP:中兴通讯">
+      <data key="d0">中兴通讯</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C032">
+      <data key="d0">华为被列入实体清单及芯片断供</data>
+      <data key="d1">案例</data>
+      <data key="d2">#F39B7F</data>
+      <data key="d3">5</data>
+      <data key="d4">2019</data>
+    </node>
+    <node id="COMP:华为">
+      <data key="d0">华为</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C033">
+      <data key="d0">中芯国际被列入实体清单</data>
+      <data key="d1">案例</data>
+      <data key="d2">#F39B7F</data>
+      <data key="d3">4</data>
+      <data key="d4">2020</data>
+    </node>
+    <node id="COMP:中芯国际">
+      <data key="d0">中芯国际</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C034">
+      <data key="d0">寒武纪被列入实体清单</data>
+      <data key="d1">案例</data>
+      <data key="d2">#F39B7F</data>
+      <data key="d3">3</data>
+      <data key="d4">2022</data>
+    </node>
+    <node id="COMP:寒武纪">
+      <data key="d0">寒武纪</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C035">
+      <data key="d0">科大讯飞、旷视等AI企业实体清单事件</data>
+      <data key="d1">案例</data>
+      <data key="d2">#F39B7F</data>
+      <data key="d3">3</data>
+      <data key="d4">2019</data>
+    </node>
+    <node id="COMP:科大讯飞">
+      <data key="d0">科大讯飞</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C036">
+      <data key="d0">英伟达高端GPU对华出口管制</data>
+      <data key="d1">案例</data>
+      <data key="d2">#F39B7F</data>
+      <data key="d3">4</data>
+      <data key="d4">2022</data>
+    </node>
+    <node id="COMP:英伟达及中国AI企业">
+      <data key="d0">英伟达及中国AI企业</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C037">
+      <data key="d0">ASML EUV光刻机对华禁售</data>
+      <data key="d1">案例</data>
+      <data key="d2">#F39B7F</data>
+      <data key="d3">4</data>
+      <data key="d4">2019</data>
+    </node>
+    <node id="COMP:ASML">
+      <data key="d0">ASML</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C038">
+      <data key="d0">TikTok美国'不卖就禁'法案</data>
+      <data key="d1">案例</data>
+      <data key="d2">#F39B7F</data>
+      <data key="d3">5</data>
+      <data key="d4">2024</data>
+    </node>
+    <node id="COMP:字节跳动">
+      <data key="d0">字节跳动</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C039">
+      <data key="d0">Grindr被CFIUS强制要求出售</data>
+      <data key="d1">案例</data>
+      <data key="d2">#F39B7F</data>
+      <data key="d3">3</data>
+      <data key="d4">2019</data>
+    </node>
+    <node id="COMP:昆仑万维">
+      <data key="d0">昆仑万维</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C040">
+      <data key="d0">图森未来CFIUS审查与退市</data>
+      <data key="d1">案例</data>
+      <data key="d2">#F39B7F</data>
+      <data key="d3">4</data>
+      <data key="d4">2022</data>
+    </node>
+    <node id="COMP:图森未来">
+      <data key="d0">图森未来</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C041">
+      <data key="d0">药明康德遭美国生物安全法案冲击</data>
+      <data key="d1">案例</data>
+      <data key="d2">#F39B7F</data>
+      <data key="d3">3</data>
+      <data key="d4">2024</data>
+    </node>
+    <node id="COMP:药明康德">
+      <data key="d0">药明康德</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C042">
+      <data key="d0">商汤科技IPO遭遇美国投资禁令</data>
+      <data key="d1">案例</data>
+      <data key="d2">#F39B7F</data>
+      <data key="d3">3</data>
+      <data key="d4">2021</data>
+    </node>
+    <node id="COMP:商汤科技">
+      <data key="d0">商汤科技</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C043">
+      <data key="d0">贺建奎基因编辑婴儿案</data>
+      <data key="d1">案例</data>
+      <data key="d2">#00A087</data>
+      <data key="d3">5</data>
+      <data key="d4">2018</data>
+    </node>
+    <node id="COMP:瀚海基因">
+      <data key="d0">瀚海基因</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C044">
+      <data key="d0">包头AI换脸诈骗案</data>
+      <data key="d1">案例</data>
+      <data key="d2">#00A087</data>
+      <data key="d3">2</data>
+      <data key="d4">2023</data>
+    </node>
+    <node id="COMP:">
+      <data key="d0" />
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C045">
+      <data key="d0">Character.AI青少年自杀诉讼</data>
+      <data key="d1">案例</data>
+      <data key="d2">#00A087</data>
+      <data key="d3">3</data>
+      <data key="d4">2024</data>
+    </node>
+    <node id="COMP:Character.AI">
+      <data key="d0">Character.AI</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C046">
+      <data key="d0">亚马逊AI招聘工具性别歧视</data>
+      <data key="d1">案例</data>
+      <data key="d2">#00A087</data>
+      <data key="d3">2</data>
+      <data key="d4">2018</data>
+    </node>
+    <node id="COMP:亚马逊">
+      <data key="d0">亚马逊</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C047">
+      <data key="d0">大数据杀熟与算法价格歧视整治</data>
+      <data key="d1">案例</data>
+      <data key="d2">#00A087</data>
+      <data key="d3">2</data>
+      <data key="d4">2021</data>
+    </node>
+    <node id="COMP:国内多家平台企业">
+      <data key="d0">国内多家平台企业</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C048">
+      <data key="d0">萝卜快跑无人驾驶就业舆情</data>
+      <data key="d1">案例</data>
+      <data key="d2">#00A087</data>
+      <data key="d3">1</data>
+      <data key="d4">2024</data>
+    </node>
+    <node id="COMP:百度Apollo">
+      <data key="d0">百度Apollo</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C049">
+      <data key="d0">Theranos血检技术造假案</data>
+      <data key="d1">案例</data>
+      <data key="d2">#8491B4</data>
+      <data key="d3">5</data>
+      <data key="d4">2018</data>
+    </node>
+    <node id="COMP:Theranos">
+      <data key="d0">Theranos</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C050">
+      <data key="d0">Nikola电动卡车造假做空案</data>
+      <data key="d1">案例</data>
+      <data key="d2">#8491B4</data>
+      <data key="d3">4</data>
+      <data key="d4">2020</data>
+    </node>
+    <node id="COMP:Nikola">
+      <data key="d0">Nikola</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C051">
+      <data key="d0">武汉弘芯千亿芯片项目烂尾</data>
+      <data key="d1">案例</data>
+      <data key="d2">#8491B4</data>
+      <data key="d3">5</data>
+      <data key="d4">2020</data>
+    </node>
+    <node id="COMP:武汉弘芯">
+      <data key="d0">武汉弘芯</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C052">
+      <data key="d0">红芯浏览器'自主内核'造假</data>
+      <data key="d1">案例</data>
+      <data key="d2">#8491B4</data>
+      <data key="d3">2</data>
+      <data key="d4">2018</data>
+    </node>
+    <node id="COMP:红芯时代">
+      <data key="d0">红芯时代</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C053">
+      <data key="d0">柔宇科技破产清算</data>
+      <data key="d1">案例</data>
+      <data key="d2">#8491B4</data>
+      <data key="d3">5</data>
+      <data key="d4">2024</data>
+    </node>
+    <node id="COMP:柔宇科技">
+      <data key="d0">柔宇科技</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C054">
+      <data key="d0">哲库科技(ZEKU)突然解散</data>
+      <data key="d1">案例</data>
+      <data key="d2">#8491B4</data>
+      <data key="d3">4</data>
+      <data key="d4">2023</data>
+    </node>
+    <node id="COMP:OPPO哲库">
+      <data key="d0">OPPO哲库</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C055">
+      <data key="d0">威马汽车破产重整</data>
+      <data key="d1">案例</data>
+      <data key="d2">#8491B4</data>
+      <data key="d3">5</data>
+      <data key="d4">2023</data>
+    </node>
+    <node id="COMP:威马汽车">
+      <data key="d0">威马汽车</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C056">
+      <data key="d0">紫光集团债务违约与重整</data>
+      <data key="d1">案例</data>
+      <data key="d2">#8491B4</data>
+      <data key="d3">5</data>
+      <data key="d4">2020</data>
+    </node>
+    <node id="COMP:紫光集团">
+      <data key="d0">紫光集团</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C057">
+      <data key="d0">WeWork估值崩塌与IPO失败</data>
+      <data key="d1">案例</data>
+      <data key="d2">#8491B4</data>
+      <data key="d3">5</data>
+      <data key="d4">2019</data>
+    </node>
+    <node id="COMP:WeWork">
+      <data key="d0">WeWork</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C058">
+      <data key="d0">Stability AI资金链与治理危机</data>
+      <data key="d1">案例</data>
+      <data key="d2">#8491B4</data>
+      <data key="d3">3</data>
+      <data key="d4">2024</data>
+    </node>
+    <node id="CASE:C059">
+      <data key="d0">Builder.ai破产与'伪AI'争议</data>
+      <data key="d1">案例</data>
+      <data key="d2">#8491B4</data>
+      <data key="d3">4</data>
+      <data key="d4">2025</data>
+    </node>
+    <node id="COMP:Builder.ai">
+      <data key="d0">Builder.ai</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <node id="CASE:C060">
+      <data key="d0">硅谷银行倒闭冲击科创企业现金流</data>
+      <data key="d1">案例</data>
+      <data key="d2">#8491B4</data>
+      <data key="d3">4</data>
+      <data key="d4">2023</data>
+    </node>
+    <node id="COMP:SVB及科创客户群体">
+      <data key="d0">SVB及科创客户群体</data>
+      <data key="d1">企业</data>
+      <data key="d2">#D4A017</data>
+    </node>
+    <edge source="DIM:ALG" target="SUB:ALG-1">
+      <data key="d5">属于</data>
+    </edge>
+    <edge source="DIM:ALG" target="SUB:ALG-2">
+      <data key="d5">属于</data>
+    </edge>
+    <edge source="DIM:ALG" target="SUB:ALG-3">
+      <data key="d5">属于</data>
+    </edge>
+    <edge source="DIM:ALG" target="SUB:ALG-4">
+      <data key="d5">属于</data>
+    </edge>
+    <edge source="SUB:ALG-1" target="CASE:C001">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:ALG-1" target="CASE:C002">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:ALG-1" target="CASE:C003">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:ALG-2" target="CASE:C004">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:ALG-2" target="CASE:C005">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:ALG-2" target="CASE:C006">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:ALG-3" target="CASE:C007">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:ALG-3" target="CASE:C008">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:ALG-4" target="CASE:C009">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:ALG-4" target="CASE:C010">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="DIM:DATA" target="SUB:DATA-1">
+      <data key="d5">属于</data>
+    </edge>
+    <edge source="DIM:DATA" target="SUB:DATA-2">
+      <data key="d5">属于</data>
+    </edge>
+    <edge source="DIM:DATA" target="SUB:DATA-3">
+      <data key="d5">属于</data>
+    </edge>
+    <edge source="DIM:DATA" target="SUB:DATA-4">
+      <data key="d5">属于</data>
+    </edge>
+    <edge source="SUB:DATA-1" target="CASE:C011">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:DATA-1" target="CASE:C012">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:DATA-1" target="CASE:C013">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:DATA-1" target="CASE:C014">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:DATA-2" target="CASE:C015">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:DATA-2" target="CASE:C016">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:DATA-2" target="CASE:C017">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:DATA-3" target="CASE:C018">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:DATA-3" target="CASE:C019">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:DATA-3" target="CASE:C020">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="DIM:ETH" target="SUB:ETH-1">
+      <data key="d5">属于</data>
+    </edge>
+    <edge source="DIM:ETH" target="SUB:ETH-2">
+      <data key="d5">属于</data>
+    </edge>
+    <edge source="DIM:ETH" target="SUB:ETH-3">
+      <data key="d5">属于</data>
+    </edge>
+    <edge source="DIM:ETH" target="SUB:ETH-4">
+      <data key="d5">属于</data>
+    </edge>
+    <edge source="SUB:ETH-1" target="CASE:C043">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:ETH-2" target="CASE:C044">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:ETH-3" target="CASE:C046">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:ETH-3" target="CASE:C047">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:ETH-4" target="CASE:C045">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:ETH-4" target="CASE:C048">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="DIM:IP" target="SUB:IP-1">
+      <data key="d5">属于</data>
+    </edge>
+    <edge source="DIM:IP" target="SUB:IP-2">
+      <data key="d5">属于</data>
+    </edge>
+    <edge source="DIM:IP" target="SUB:IP-3">
+      <data key="d5">属于</data>
+    </edge>
+    <edge source="DIM:IP" target="SUB:IP-4">
+      <data key="d5">属于</data>
+    </edge>
+    <edge source="SUB:IP-1" target="CASE:C027">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:IP-1" target="CASE:C028">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:IP-2" target="CASE:C025">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:IP-2" target="CASE:C026">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:IP-3" target="CASE:C021">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:IP-3" target="CASE:C022">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:IP-3" target="CASE:C023">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:IP-3" target="CASE:C024">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:IP-4" target="CASE:C029">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="DIM:GEO" target="SUB:GEO-1">
+      <data key="d5">属于</data>
+    </edge>
+    <edge source="DIM:GEO" target="SUB:GEO-2">
+      <data key="d5">属于</data>
+    </edge>
+    <edge source="DIM:GEO" target="SUB:GEO-3">
+      <data key="d5">属于</data>
+    </edge>
+    <edge source="DIM:GEO" target="SUB:GEO-4">
+      <data key="d5">属于</data>
+    </edge>
+    <edge source="SUB:GEO-1" target="CASE:C030">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:GEO-1" target="CASE:C031">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:GEO-1" target="CASE:C032">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:GEO-1" target="CASE:C033">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:GEO-1" target="CASE:C034">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:GEO-1" target="CASE:C035">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:GEO-2" target="CASE:C036">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:GEO-2" target="CASE:C037">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:GEO-3" target="CASE:C038">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:GEO-3" target="CASE:C041">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:GEO-4" target="CASE:C039">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:GEO-4" target="CASE:C040">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:GEO-4" target="CASE:C042">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="DIM:FIN" target="SUB:FIN-1">
+      <data key="d5">属于</data>
+    </edge>
+    <edge source="DIM:FIN" target="SUB:FIN-2">
+      <data key="d5">属于</data>
+    </edge>
+    <edge source="DIM:FIN" target="SUB:FIN-3">
+      <data key="d5">属于</data>
+    </edge>
+    <edge source="DIM:FIN" target="SUB:FIN-4">
+      <data key="d5">属于</data>
+    </edge>
+    <edge source="SUB:FIN-1" target="CASE:C055">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:FIN-1" target="CASE:C057">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:FIN-1" target="CASE:C058">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:FIN-2" target="CASE:C054">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:FIN-3" target="CASE:C053">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:FIN-3" target="CASE:C056">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:FIN-3" target="CASE:C060">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:FIN-4" target="CASE:C049">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:FIN-4" target="CASE:C050">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:FIN-4" target="CASE:C051">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:FIN-4" target="CASE:C052">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="SUB:FIN-4" target="CASE:C059">
+      <data key="d5">归类</data>
+    </edge>
+    <edge source="LC:初创期" target="CASE:C022">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:初创期" target="CASE:C023">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:初创期" target="CASE:C043">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:初创期" target="CASE:C051">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:初创期" target="CASE:C052">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:初创期" target="CASE:C058">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:初创期" target="CASE:C060">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成长期" target="CASE:C001">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成长期" target="CASE:C002">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成长期" target="CASE:C008">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成长期" target="CASE:C009">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成长期" target="CASE:C012">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成长期" target="CASE:C013">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成长期" target="CASE:C016">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成长期" target="CASE:C017">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成长期" target="CASE:C019">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成长期" target="CASE:C021">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成长期" target="CASE:C024">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成长期" target="CASE:C026">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成长期" target="CASE:C027">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成长期" target="CASE:C028">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成长期" target="CASE:C030">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成长期" target="CASE:C034">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成长期" target="CASE:C035">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成长期" target="CASE:C036">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成长期" target="CASE:C040">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成长期" target="CASE:C042">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成长期" target="CASE:C044">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成长期" target="CASE:C045">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成长期" target="CASE:C048">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成长期" target="CASE:C049">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成长期" target="CASE:C050">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成长期" target="CASE:C053">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成长期" target="CASE:C054">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成长期" target="CASE:C055">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成长期" target="CASE:C057">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成长期" target="CASE:C059">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成熟期" target="CASE:C003">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成熟期" target="CASE:C004">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成熟期" target="CASE:C005">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成熟期" target="CASE:C006">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成熟期" target="CASE:C007">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成熟期" target="CASE:C010">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成熟期" target="CASE:C011">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成熟期" target="CASE:C014">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成熟期" target="CASE:C015">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成熟期" target="CASE:C018">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成熟期" target="CASE:C020">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成熟期" target="CASE:C031">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成熟期" target="CASE:C032">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成熟期" target="CASE:C033">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成熟期" target="CASE:C037">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成熟期" target="CASE:C041">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成熟期" target="CASE:C046">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成熟期" target="CASE:C047">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:成熟期" target="CASE:C056">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:出海拓展期" target="CASE:C025">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:出海拓展期" target="CASE:C029">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:出海拓展期" target="CASE:C038">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="LC:出海拓展期" target="CASE:C039">
+      <data key="d5">发生于</data>
+    </edge>
+    <edge source="CASE:C001" target="COMP:Uber ATG">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C002" target="COMP:Cruise">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C003" target="COMP:特斯拉">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C004" target="COMP:Levidow律所">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C005" target="COMP:加拿大航空">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C006" target="COMP:谷歌">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C007" target="COMP:微软">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C008" target="COMP:深度求索">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C009" target="COMP:Argo AI">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C010" target="COMP:IBM">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C011" target="COMP:滴滴全球">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C012" target="COMP:Tools for Humanity">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C013" target="COMP:Clearview AI">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C014" target="COMP:Facebook">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C015" target="COMP:Meta">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C016" target="COMP:OpenAI">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="COMP:OpenAI" target="CASE:C021">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C017" target="COMP:华大基因等">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C018" target="COMP:三星电子">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C019" target="COMP:蔚来汽车">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C020" target="COMP:23andMe">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C022" target="COMP:Stability AI">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="COMP:Stability AI" target="CASE:C058">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C023" target="COMP:Suno">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C024" target="COMP:GitHub">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C025" target="COMP:海能达">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C026" target="COMP:小鹏汽车">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C027" target="COMP:中微半导体">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C028" target="COMP:中创新航">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C029" target="COMP:大疆">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C030" target="COMP:福建晋华">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C031" target="COMP:中兴通讯">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C032" target="COMP:华为">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C033" target="COMP:中芯国际">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C034" target="COMP:寒武纪">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C035" target="COMP:科大讯飞">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C036" target="COMP:英伟达及中国AI企业">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C037" target="COMP:ASML">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C038" target="COMP:字节跳动">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C039" target="COMP:昆仑万维">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C040" target="COMP:图森未来">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C041" target="COMP:药明康德">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C042" target="COMP:商汤科技">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C043" target="COMP:瀚海基因">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C044" target="COMP:">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C045" target="COMP:Character.AI">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C046" target="COMP:亚马逊">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C047" target="COMP:国内多家平台企业">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C048" target="COMP:百度Apollo">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C049" target="COMP:Theranos">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C050" target="COMP:Nikola">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C051" target="COMP:武汉弘芯">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C052" target="COMP:红芯时代">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C053" target="COMP:柔宇科技">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C054" target="COMP:OPPO哲库">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C055" target="COMP:威马汽车">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C056" target="COMP:紫光集团">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C057" target="COMP:WeWork">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C059" target="COMP:Builder.ai">
+      <data key="d5">涉及</data>
+    </edge>
+    <edge source="CASE:C060" target="COMP:SVB及科创客户群体">
+      <data key="d5">涉及</data>
+    </edge>
+  </graph>
+</graphml>
