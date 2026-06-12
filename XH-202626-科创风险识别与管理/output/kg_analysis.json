@@ -1,0 +1,62 @@
+{
+  "nodes": 152,
+  "edges": 204,
+  "top_risk_subcategories_by_degree": [
+    {
+      "node": "SUB:GEO-1",
+      "label": "出口管制与实体清单",
+      "degree_centrality": 0.0464,
+      "betweenness": 0.0892,
+      "connected_cases": 6
+    },
+    {
+      "node": "SUB:FIN-4",
+      "label": "财务造假与信息披露",
+      "degree_centrality": 0.0397,
+      "betweenness": 0.0548,
+      "connected_cases": 5
+    },
+    {
+      "node": "SUB:DATA-1",
+      "label": "个人信息保护违规",
+      "degree_centrality": 0.0331,
+      "betweenness": 0.0507,
+      "connected_cases": 4
+    },
+    {
+      "node": "SUB:IP-3",
+      "label": "训练语料与内容版权",
+      "degree_centrality": 0.0331,
+      "betweenness": 0.0584,
+      "connected_cases": 4
+    },
+    {
+      "node": "SUB:ALG-1",
+      "label": "算法失效与安全事故",
+      "degree_centrality": 0.0265,
+      "betweenness": 0.0331,
+      "connected_cases": 3
+    },
+    {
+      "node": "SUB:ALG-2",
+      "label": "模型幻觉与输出可靠性",
+      "degree_centrality": 0.0265,
+      "betweenness": 0.0084,
+      "connected_cases": 3
+    },
+    {
+      "node": "SUB:DATA-2",
+      "label": "数据跨境流动违规",
+      "degree_centrality": 0.0265,
+      "betweenness": 0.0325,
+      "connected_cases": 3
+    },
+    {
+      "node": "SUB:DATA-3",
+      "label": "数据泄露与内部滥用",
+      "degree_centrality": 0.0265,
+      "betweenness": 0.0367,
+      "connected_cases": 3
+    }
+  ]
+}

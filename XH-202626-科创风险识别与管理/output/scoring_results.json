@@ -1,0 +1,251 @@
+{
+  "ahp": {
+    "weights": {
+      "ALG": 0.1757,
+      "DATA": 0.3154,
+      "ETH": 0.0602,
+      "IP": 0.0972,
+      "GEO": 0.1757,
+      "FIN": 0.1757
+    },
+    "lambda_max": 6.0323,
+    "CI": 0.0065,
+    "CR": 0.0052
+  },
+  "entropy_weights": {
+    "ALG": 0.0562,
+    "DATA": 0.1341,
+    "ETH": 0.1482,
+    "IP": 0.2029,
+    "GEO": 0.2054,
+    "FIN": 0.2533
+  },
+  "combined_weights": {
+    "ALG": 0.1056,
+    "DATA": 0.2186,
+    "ETH": 0.1004,
+    "IP": 0.1493,
+    "GEO": 0.2019,
+    "FIN": 0.2243
+  },
+  "demo_note": "企业画像为模拟演示数据；权重计算基于真实案例库与专家判断矩阵",
+  "firm_scores": [
+    {
+      "name": "企业A·大模型独角兽",
+      "stage": "成长期",
+      "raw_exposure": {
+        "ALG": 78,
+        "DATA": 82,
+        "ETH": 60,
+        "IP": 75,
+        "GEO": 70,
+        "FIN": 65
+      },
+      "adjusted": {
+        "ALG": 74.9,
+        "DATA": 75.4,
+        "ETH": 55.2,
+        "IP": 69.0,
+        "GEO": 58.8,
+        "FIN": 62.4
+      },
+      "star_risk_index": 66.1,
+      "grade": "橙色关注",
+      "top_dims": [
+        "DATA",
+        "FIN"
+      ]
+    },
+    {
+      "name": "企业G·AIGC内容平台",
+      "stage": "初创期",
+      "raw_exposure": {
+        "ALG": 65,
+        "DATA": 58,
+        "ETH": 80,
+        "IP": 85,
+        "GEO": 30,
+        "FIN": 75
+      },
+      "adjusted": {
+        "ALG": 54.6,
+        "DATA": 46.4,
+        "ETH": 70.4,
+        "IP": 71.4,
+        "GEO": 22.8,
+        "FIN": 75.0
+      },
+      "star_risk_index": 55.1,
+      "grade": "橙色关注",
+      "top_dims": [
+        "FIN",
+        "IP"
+      ]
+    },
+    {
+      "name": "企业E·跨境电商SaaS",
+      "stage": "出海拓展期",
+      "raw_exposure": {
+        "ALG": 35,
+        "DATA": 85,
+        "ETH": 30,
+        "IP": 50,
+        "GEO": 65,
+        "FIN": 45
+      },
+      "adjusted": {
+        "ALG": 30.8,
+        "DATA": 85.0,
+        "ETH": 27.6,
+        "IP": 50.0,
+        "GEO": 65.0,
+        "FIN": 39.6
+      },
+      "star_risk_index": 54.1,
+      "grade": "黄色提示",
+      "top_dims": [
+        "DATA",
+        "GEO"
+      ]
+    },
+    {
+      "name": "企业B·自动驾驶方案商",
+      "stage": "成长期",
+      "raw_exposure": {
+        "ALG": 90,
+        "DATA": 55,
+        "ETH": 50,
+        "IP": 45,
+        "GEO": 40,
+        "FIN": 70
+      },
+      "adjusted": {
+        "ALG": 86.4,
+        "DATA": 50.6,
+        "ETH": 46.0,
+        "IP": 41.4,
+        "GEO": 33.6,
+        "FIN": 67.2
+      },
+      "star_risk_index": 52.8,
+      "grade": "黄色提示",
+      "top_dims": [
+        "FIN",
+        "DATA"
+      ]
+    },
+    {
+      "name": "企业D·AI芯片设计",
+      "stage": "成长期",
+      "raw_exposure": {
+        "ALG": 45,
+        "DATA": 30,
+        "ETH": 20,
+        "IP": 60,
+        "GEO": 92,
+        "FIN": 72
+      },
+      "adjusted": {
+        "ALG": 43.2,
+        "DATA": 27.6,
+        "ETH": 18.4,
+        "IP": 55.2,
+        "GEO": 77.3,
+        "FIN": 69.1
+      },
+      "star_risk_index": 51.8,
+      "grade": "黄色提示",
+      "top_dims": [
+        "GEO",
+        "FIN"
+      ]
+    },
+    {
+      "name": "企业C·AI医疗影像",
+      "stage": "初创期",
+      "raw_exposure": {
+        "ALG": 60,
+        "DATA": 75,
+        "ETH": 70,
+        "IP": 40,
+        "GEO": 25,
+        "FIN": 80
+      },
+      "adjusted": {
+        "ALG": 50.4,
+        "DATA": 60.0,
+        "ETH": 61.6,
+        "IP": 33.6,
+        "GEO": 19.0,
+        "FIN": 80.0
+      },
+      "star_risk_index": 51.4,
+      "grade": "黄色提示",
+      "top_dims": [
+        "FIN",
+        "DATA"
+      ]
+    },
+    {
+      "name": "企业F·成熟平台企业",
+      "stage": "成熟期",
+      "raw_exposure": {
+        "ALG": 50,
+        "DATA": 60,
+        "ETH": 55,
+        "IP": 40,
+        "GEO": 45,
+        "FIN": 25
+      },
+      "adjusted": {
+        "ALG": 46.0,
+        "DATA": 57.6,
+        "ETH": 48.4,
+        "IP": 35.2,
+        "GEO": 43.2,
+        "FIN": 21.0
+      },
+      "star_risk_index": 41.0,
+      "grade": "黄色提示",
+      "top_dims": [
+        "DATA",
+        "GEO"
+      ]
+    },
+    {
+      "name": "企业H·机器人集成商",
+      "stage": "成熟期",
+      "raw_exposure": {
+        "ALG": 55,
+        "DATA": 35,
+        "ETH": 35,
+        "IP": 45,
+        "GEO": 50,
+        "FIN": 40
+      },
+      "adjusted": {
+        "ALG": 50.6,
+        "DATA": 33.6,
+        "ETH": 30.8,
+        "IP": 39.6,
+        "GEO": 48.0,
+        "FIN": 33.6
+      },
+      "star_risk_index": 38.9,
+      "grade": "绿色正常",
+      "top_dims": [
+        "GEO",
+        "FIN"
+      ]
+    }
+  ],
+  "insurance_pricing_demo": {
+    "simulations": 100000,
+    "annual_freq_lambda": 0.35,
+    "severity_median_wan": 800.0,
+    "pure_premium_wan": 459.6,
+    "VaR99_wan": 5899.0,
+    "TVaR99_wan": 9091.2,
+    "prob_no_loss": 0.708
+  }
+}
