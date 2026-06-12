@@ -278,6 +278,8 @@ def get_financial_snapshot(symbol: str, force: bool = False) -> dict:
             keep = [c for c in cols if c in fin.columns]
             recent = fin[keep].rename(columns=cols).tail(4)
             recent["date"] = recent["date"].map(_norm_date)
+            # NaN 不是合法 JSON，必须转 None，否则 API 序列化报错
+            recent = recent.astype(object).where(pd.notna(recent), None)
             snapshot["financials"] = recent.to_dict(orient="records")
     except Exception as e:  # noqa: BLE001
         snapshot["errors"]["financials"] = str(e)
