@@ -1,0 +1,8 @@
+akshare>=1.14.0
+pandas>=2.0
+fastapi>=0.110
+uvicorn>=0.29
+backtrader>=1.9.78.123
+httpx>=0.27
+python-dotenv>=1.0
+pydantic>=2.6
